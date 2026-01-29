@@ -1,0 +1,11 @@
+question,expected_answer,expected_sources,category
+"How do I initialize the SDK?","Import the SDK and call initialize() with your API key: `import { SDK } from 'our-sdk'; SDK.initialize({ apiKey: 'your-key' });`","api-reference/getting-started.md",setup
+"What are the rate limits?","Free tier: 100 requests/minute. Pro tier: 1000 requests/minute. Enterprise: Unlimited. Rate limit headers are included in all responses.","api-reference/rate-limits.md",limits
+"How do I handle errors?","All API errors return a standard error object with 'code', 'message', and 'details' fields. Use try-catch blocks and check response.ok before processing.","api-reference/errors.md,guides/best-practices.md",errors
+"What authentication methods are supported?","We support API keys (header-based), OAuth 2.0, and JWT tokens. API keys are recommended for server-to-server communication.","api-reference/authentication.md",auth
+"How do I paginate results?","Use 'page' and 'limit' query parameters. Response includes 'total', 'page', 'limit', and 'hasMore' fields. Maximum limit is 100 items per page.","api-reference/pagination.md",data
+"What's the request timeout?","Default timeout is 30 seconds. You can configure custom timeouts per request using the 'timeout' option. Maximum allowed is 120 seconds.","api-reference/configuration.md",setup
+"How do I enable debug mode?","Set DEBUG=true in your environment or pass { debug: true } to initialize(). This enables verbose logging and request/response tracing.","guides/debugging.md,api-reference/configuration.md",setup
+"What data formats are supported?","Request bodies accept JSON (application/json) and form data (multipart/form-data for file uploads). Responses are always JSON.","api-reference/formats.md",data
+"How do I webhook setup?","Register webhook URLs in the dashboard under Settings > Webhooks. We support signature verification using HMAC-SHA256.","guides/webhooks.md,api-reference/events.md",integration
+"What SDKs are available?","Official SDKs for JavaScript/TypeScript, Python, Go, Ruby, and Java. Community SDKs available for PHP, Rust, and C#.","getting-started/sdks.md",setup

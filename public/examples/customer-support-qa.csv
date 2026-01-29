@@ -1,0 +1,11 @@
+question,expected_answer,expected_sources,category
+"How do I reset my password?","To reset your password, go to the login page and click 'Forgot Password'. Enter your email address and you'll receive a reset link within 5 minutes.","docs/auth.md,docs/troubleshooting.md",authentication
+"What are your business hours?","Our customer support team is available Monday through Friday, 9 AM to 6 PM EST. For urgent issues, premium customers have access to 24/7 support.","docs/support.md",general
+"How do I cancel my subscription?","You can cancel your subscription at any time from your account settings. Go to Settings > Subscription > Cancel Subscription. Your access will continue until the end of your billing period.","docs/billing.md,docs/account.md",billing
+"What payment methods do you accept?","We accept all major credit cards (Visa, MasterCard, American Express), PayPal, and bank transfers for enterprise accounts.","docs/billing.md",billing
+"How do I contact support?","You can reach our support team via email at support@example.com, through the in-app chat, or by calling 1-800-EXAMPLE during business hours.","docs/support.md",general
+"Is my data secure?","Yes, we use industry-standard AES-256 encryption for data at rest and TLS 1.3 for data in transit. All data is stored in SOC 2 compliant data centers.","docs/security.md,docs/privacy.md",security
+"How do I export my data?","Go to Settings > Data > Export. You can download your data in CSV, JSON, or PDF format. Large exports may take up to 24 hours to prepare.","docs/data.md,docs/account.md",data
+"What's included in the Pro plan?","The Pro plan includes unlimited projects, advanced analytics, priority support, custom integrations, and team collaboration features for up to 50 users.","docs/pricing.md,docs/features.md",billing
+"How do I enable two-factor authentication?","Go to Settings > Security > Two-Factor Authentication. You can use an authenticator app (recommended) or SMS verification.","docs/security.md,docs/account.md",security
+"Can I upgrade my plan mid-cycle?","Yes, you can upgrade at any time. You'll be charged a prorated amount for the remainder of your billing cycle. Downgrades take effect at the start of the next billing period.","docs/billing.md,docs/pricing.md",billing
